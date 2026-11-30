@@ -44,7 +44,7 @@ dependencies {
     // In keycloak, slf4j is bridged to jboss-logging. For test runtime here use slf4j-simple.
     testImplementation("org.slf4j:slf4j-simple:2.0.20")
     // To create mock instances
-    testImplementation("org.mockito:mockito-junit-jupiter:5.24.0")
+    testImplementation("org.mockito:mockito-junit-jupiter:5.25.0")
     testImplementation("org.keycloak:keycloak-core:26.8.2")
     // compileOnly above for main sources (Keycloak provides it at runtime) but a test-runtime
     // dependency here, so tests exercise the real SimpleHttp class and will catch a future
